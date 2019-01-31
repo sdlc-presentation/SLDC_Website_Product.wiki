@@ -1,14 +1,42 @@
-                                               SDLC WIKI PLANNING
+                                             SDLC WIKI PLANNING
+Sprint planning
+Roles (product/github owner, scrum master, coder, designer)
+Sprint backlog
+Burndown chart
+Scrum 1
+Photo of standup
+Objectives
+Who does what?
+Scrum 2
+Photo of standup
+Review of progress
+Blocking issues
+Objectives
+Who does what?
+Scrum 3
+Photo of standup
+Review of progress
+Blocking issues
+Objectives
+Who does what?
+Sprint review
+Demo minimum viable product
+Humble brag about code / design
+Sprint retrospective on process / group work
+Good
+Tweek
+Jettison
+
 
 Roles: Team, Product Owner, and Scrum Master
 
-Reid Gledhill: Team
+Reid Gledhill: Coder
 As a member of the team, Reid works diligently to construct and develop a viable javascript program that will revolutionize the world of gaming. His main priority is using the object-orientated language javascript to code an interesting and enjoyable game that will be compelling and invaluable. 
 
-Andrew Waschburg:Team
-Andrew serves as an integral part of this organization. His hard-work with HTML
+Andrew Wachsberg: Team
+Andrew serves as an integral part of this organization. His hard work with the presentation
 
-Nick Cai: Team
+Nick Cai: Designer
 
 Hayden Klayman: Scrum Master
 
@@ -19,21 +47,25 @@ This game will be suitable for
 
 Product Backlog:
 
-User Story 1: Interactive components, or obstacles should be integrated into this program. By having other objects, the avatar can interact with them, for example jumping over bushes, or firing projectiles. This addition will enhance the game by giving it a purpose, such as avoiding obstacles, or eliminating them. Without interactive components, the program will be pointless, with an avatar roaming around aimlessly.
+User Story 1: As a teenage high school student, I need interactive components or obstacles that should be integrated into this program. So that, by having other objects, the avatar can interact with them, for example, jumping over bushes or firing projectiles. This addition will enhance the game by giving it a purpose, such as avoiding obstacles or eliminating them. Without interactive components, the program will be pointless, with an avatar roaming around aimlessly.
 
-User Story 2: Audio, including sound effects and background music are indispensable parts of a game. A simple explosion, scream, or running sound effect will help with immersing the player into the game, and fully absorbing them to achieve maximum exultation. Background music also works with enhancing the player experience, and prevents a vapid game.
+User Story 2: As an experienced gamer, I need audio, including sound effects and background music, so the experience will be immersive. A simple explosion, scream, or running sound effect will help with immersing the player into the game, and fully absorbing them to achieve maximum exultation. Background music also works with enhancing the player experience and prevents a vapid game.
 
-User Story 3: Instructions/Start Screen
+User Story 3: As a product tester, I need to see a formal instructions/start screen to add some structure to the game. The instructions will provide the player with which buttons to press, and how to the play the game efficiently and have some prior knowledge. The start screen will be appreciated by not having players dive right into the game, giving some time to prepare mentally and physically.
 
+User Story 4: As a gamer who relies on playing with others, I need multiplayer to have a good experience playing the game with others. I need a competitive aspect and an online mode to increase the enjoyment levels, and have fun with others. This feature would be incredibly useful  to 
 
+User Story 5: Collisions
 
+User Story 6: Score
 
+User Story 7: Levels
 
-
-
-
-
+User Story 9: 
 
 
 Sprint Backlog:
+
+
+Burndown Chart:
 
