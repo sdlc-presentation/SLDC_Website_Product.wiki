@@ -37,7 +37,7 @@ Objectives:
 - Assign roles to each member of the group, including Scrum Master, Product/Github Owner, Team, Coder, Designer etc.
 - Begin progress on the game, that includes javascript, HTML, and CSS. The game is going to be a tic-tac-toe game, with interactive buttons to click on.
 - Begin work on presentation, make it aesthetically pleasing, also commence the construction of the burndown chart, and wiki content.
-- Within wiki content, create user stories, in a product backlog, select a few user stories and add them to a sprint backlog.
+- Within wiki content, create user stories, in a sprint backlog, that will hopefully be featured in the game 
 - Work on testing/fixing bugs once parts of the game have been completed, troubleshoot.
 - Record the progress of each Scrum in the Wiki.
 
@@ -49,7 +49,7 @@ Reid: A critical member of the group, Reid is our most prominent coder. He will 
 
 Nick: Works primarily on the wiki, creates user stories, assigns and describes roles, compiles user stories into a sprint backlog. He also states objectives and reviews the work done after the first scrum. In addition, includes any blocking or critical issues, and works with the troubleshooting process of the program. 
 
-Josh: Will work 
+Josh: Will work meticulously with the creation of the presentation, 
 
 Andrew:
 
