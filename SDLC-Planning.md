@@ -31,7 +31,8 @@ User Story: As a product tester, I need to see a formal instructions/start scree
 User Story: As a lazy person, I prefer/need to have buttons to click, with a simple function, so that I can understand and play the game easily, and by doing this, cater to a larger target audience. In addition, to this scoring system, it can be built upon and possibly be upgraded to have a high score system, and potentially a leaderboard, but this would require some advanced and possible unreachable complex code, especially in the time provided.
 
 Scrum 1:
-Photo of standup: https://imgur.com/a/VmGk65Z
+Photo of standup:
+<img src = https://i.postimg.cc/qq8vWs1m/DSCF9232.jpg>
 
 Objectives: 
 - Assign roles to each member of the group, including Scrum Master, Product/Github Owner, Team, Coder, Designer etc.
@@ -57,7 +58,7 @@ Andrew:
 
 Scrum 2:
 Photo of standup: 
-<img src = https://i.postimg.cc/qq8vWs1m/DSCF9232.jpg>
+
 Objectives:
 
 Review Progress:
