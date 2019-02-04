@@ -69,7 +69,33 @@ User Story: As a competitive person, I need a scoring system integrated into the
 
 User Story: As a product tester, I need to see a formal instructions/start screen to add some structure to the game. The instructions will provide the player with which buttons to press, and how to the play the game efficiently and have some prior knowledge. The start screen will be appreciated by not having players dive right into the game, giving some time to prepare mentally and physically.
 
-User Story 6: As a lazy person, I prefer/need to have buttons to click, with a simple function, so that I can understand and play the game easily, and by doing this, cater to a larger target audience. In addition, to this scoring system, it can be built upon and possibly be upgraded to have high score system, and potentially a leaderboard, but this would require some advanced and possible unreachable complex code, especially in the time provided.
+User Story 6: As a lazy person, I prefer/need to have buttons to click, with a simple function, so that I can understand and play the game easily, and by doing this, cater to a larger target audience. In addition, to this scoring system, it can be built upon and possibly be upgraded to have a high score system, and potentially a leaderboard, but this would require some advanced and possible unreachable complex code, especially in the time provided.
+
+Scrum 1:
+Photo of standup: https://imgur.com/a/VmGk65Z
+
+Objectives: 
+- Begin progress on game, that includes javascript, html, and css. The game is going to be a tic-tac-toe game, with interactive buttons to click on.
+- Begin work on presentation, make it aesthetically pleasing, also commence the construction of the burndown chart, and wiki content.
+-Within wiki content, create user stories, in a product backlog, select a few user stories and add them to a sprint backlog
+
+
+
+Scrum 2:
+Photo of standup: https://imgur.com/a/ywCG3uL
+
+Objectives:
+
+
+
+Scrum 3:
+
+
+
+
+
+
+
 
 Burndown Chart:
 
