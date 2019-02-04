@@ -57,7 +57,7 @@ Andrew:
 
 Scrum 2:
 Photo of standup: 
-<img src = https://postimg.cc/dZVFyyPd>
+<img src = https://i.postimg.cc/qq8vWs1m/DSCF9232.jpg>
 Objectives:
 
 Review Progress:
