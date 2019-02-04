@@ -28,7 +28,7 @@ User Story: As a competitive person, I need a scoring system integrated into the
 
 User Story: As a product tester, I need to see a formal instructions/start screen to add some structure to the game. The instructions will provide the player with which buttons to press, and how to the play the game efficiently and have some prior knowledge. The start screen will be appreciated by not having players dive right into the game, giving some time to prepare mentally and physically.
 
-User Story : As a lazy person, I prefer/need to have buttons to click, with a simple function, so that I can understand and play the game easily, and by doing this, cater to a larger target audience. In addition, to this scoring system, it can be built upon and possibly be upgraded to have a high score system, and potentially a leaderboard, but this would require some advanced and possible unreachable complex code, especially in the time provided.
+User Story: As a lazy person, I prefer/need to have buttons to click, with a simple function, so that I can understand and play the game easily, and by doing this, cater to a larger target audience. In addition, to this scoring system, it can be built upon and possibly be upgraded to have a high score system, and potentially a leaderboard, but this would require some advanced and possible unreachable complex code, especially in the time provided.
 
 Scrum 1:
 Photo of standup: https://imgur.com/a/VmGk65Z
@@ -49,18 +49,22 @@ Reid: A critical member of the group, Reid is our most prominent coder. He will 
 
 Nick: Works primarily on the wiki, creates user stories, assigns and describes roles, compiles user stories into a sprint backlog. He also states objectives and reviews the work done after the first scrum. In addition, includes any blocking or critical issues, and works with the troubleshooting process of the program. 
 
-Josh: Will work meticulously with the creation of the presentation, 
+Josh: Will work meticulously with the creation of the presentation, and prevent it from being an eyesore. He also works with Reid, on the website applying his skills of coding with HTML and CSS, and adding some style to enhance the complexity and 
 
-Andrew:
+Andrew: 
 
 
 
 Scrum 2:
-Photo of standup: https://imgur.com/a/ywCG3uL
-
+Photo of standup: 
+<img src = https://postimg.cc/dZVFyyPd>
 Objectives:
 
+Review Progress:
 
+Blocking Issues:
+
+Who Does What?
 
 Scrum 3:
 
