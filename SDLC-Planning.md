@@ -55,13 +55,10 @@ User Story 3: As a product tester, I need to see a formal instructions/start scr
 
 User Story 4: As a gamer who relies on playing with others, I need multiplayer to have a good experience playing the game with others. I need a competitive aspect and an online mode to increase the enjoyment levels, and have fun with others. This feature would be incredibly useful  to 
 
-User Story 5: As a professional esports player, 
+User Story 5: Score
 
-User Story 6: Score
+User Story 6: Buttons
 
-User Story 7: Levels
-
-User Story 9: 
 
 
 Sprint Backlog:
