@@ -45,11 +45,12 @@ Who Does What?
 
 Hayden: Serves as an essential contributor to the formatting and structure of the presentation, helps with reporting and fixing bugs. Also helps and offers insight into the quality/features of the game, also works with the troubleshooting and fixing any critical errors.
 
-Reid: A critical member of the group, Reid is our most prominent coder. He will work tirelessly to code in javascript and create an upgraded version of Hoel's original code
+Reid: A critical member of the group, Reid is our most prominent coder. He will work tirelessly to code in javascript and create an upgraded version of Hoel's original code. He will make a unique tic-tac-toe game where the player will be able to click on the screen, and an X or an O will appear. This game is obviously two player and complicated to create. He will also attempt to implement as many user stories
 
-Nick: Works primarily on the wiki, creates user stories, assigns and describes roles, compiles user stories into a sprint backlog. He also states objectives and reviews the work done after the first scrum. In addition includes any blocking or critical issues, and works with the troubleshooting process of the program. 
+Nick: Works primarily on the wiki, creates user stories, assigns and describes roles, compiles user stories into a sprint backlog. He also states objectives and reviews the work done after the first scrum. In addition, includes any blocking or critical issues, and works with the troubleshooting process of the program. 
 
-Josh:
+Josh: Will work 
+
 Andrew:
 
 
