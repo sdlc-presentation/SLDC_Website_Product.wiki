@@ -16,7 +16,7 @@ Hayden Klayman: Scrum Master
 Josh Dyer: Product Owner
 
 Target Audience:
-This game will be suitable for 
+This game will be suitable for children
 
 Sprint Backlog:
 
@@ -91,7 +91,7 @@ Hayden:
 
 Josh:
 
-Reid:
+Reid: Has put a noticeable amount of effort into our game, and works to enhance its
 
 Nick:
 
