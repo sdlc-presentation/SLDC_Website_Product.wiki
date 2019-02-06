@@ -69,7 +69,8 @@ Blocking Issues:
 Who Does What?
 
 Scrum 3:
-
+Photo of standup: 
+<img src = https://i.postimg.cc/3rV23J7s/DSCF9277.jpg>
 
 
 
