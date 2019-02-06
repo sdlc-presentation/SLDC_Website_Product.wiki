@@ -81,11 +81,11 @@ Objectives:
 - Add more content to the slideshow, make it more informative, making it similar to an advertisement or pitch to a major company will be the key.
 - Update the burndown chart, crossing off the user stories that have been completed. 
 - Keep working on the CSS and HTML side of the game, background images, different components, menu screen.
-- Begin testing for bugs and start troubleshooting stage, making sure it works properly.
+- Begin testing for bugs and start the troubleshooting stage, making sure it works properly.
 
 Who Does What?
 
-Andrew: 
+Andrew: Assigned to further his progress on the presentation and continue helping Reid by testing for bugs, and help with fixing critical errors. The presentation is coming along well but needs improvement more time must be spent on it. 
 
 Hayden:
 
