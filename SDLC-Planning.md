@@ -68,8 +68,12 @@ Review Progress:
 - Burndown chart is constantly being added to, and many user stories have been completed, as shown on the burndown chart.
 - The presentation has a fantastic theme, a great name, logo, and relevant information is now being added to slides. Hayden and Andrew's hard work is appreciated.
 - Work has been done on alternate aspects of the game, more specifically the HTML and CSS components. A start screen has been added, and an appropriate background image is now present.
+- Roles have been assigned, user stories are now being worked on, and as previously stated, and the Github organization and repo have been made. 
 
 Blocking Issues:
+- There is a severe error in the game, not allowing for a player to click the bottom right corner and have an X or O appear. This is stopping Reid from further developing the game until the issue is solved. 
+- Hayden is absent from class today, ultimately meaning someone will have to take on more jobs, and less work will be done.
+
 
 Objectives: 
 - Continue working on the wiki, updating the progress and work we've done since the last scrum, go over the daily objectives, and finally clearing up everyone's jobs after the scrum. 
