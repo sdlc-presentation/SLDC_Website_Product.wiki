@@ -30,6 +30,8 @@ User Story: As a product tester, I need to see a formal instructions/start scree
 
 User Story: As a lazy person, I prefer/need to have buttons to click, with a simple function, so that I can understand and play the game easily, and by doing this, cater to a larger target audience. In addition, to this scoring system, it can be built upon and possibly be upgraded to have a high score system, and potentially a leaderboard, but this would require some advanced and possible unreachable complex code, especially in the time provided.
 
+User Story: Background Image
+
 Scrum 1:
 Photo of standup:
 <img src = https://i.postimg.cc/qq8vWs1m/DSCF9232.jpg>
@@ -50,9 +52,9 @@ Reid: A critical member of the group, Reid is our most prominent coder. He will 
 
 Nick: Works primarily on the wiki, creates user stories, assigns and describes roles, compiles user stories into a sprint backlog. He also states objectives and reviews the work done after the first scrum. In addition, includes any blocking or critical issues, and works with the troubleshooting process of the program. 
 
-Josh: Will work meticulously with the creation of the presentation, and prevent it from being an eyesore. He also works with Reid, on the website applying his skills of coding with HTML and CSS, and adding some style to enhance the complexity and 
+Josh: Will work meticulously with the creation of the presentation, and prevent it from being an eyesore. He also works with Reid, on the website applying his skills of coding with HTML and CSS and adding some style to enhance the complexity and appearance of our website and game.
 
-Andrew: 
+Andrew: Is among a group of dedicated game testers that aid with fixing bugs, but is also essential to the creation and beauty of our presentation. His hard work early on will be evident in the aesthetics of our presentation and creation of the game.
 
 
 
@@ -60,11 +62,18 @@ Scrum 2:
 Photo of standup: 
 <img src = https://i.postimg.cc/3xkPR8Th/DSCF9256.jpg>
 
-Objectives:
-
 Review Progress:
+- Reid has been working incessantly on the game, experimenting with javascript and learning through w3schools on how to code a successful and enjoyable program. 
+- The wiki has been updated, including information about the last scrum, and sprint planning. 
+- Burndown chart is constantly being added to, and many user stories have been completed, as shown on the burndown chart.
+- The presentation has a fantastic theme, a great name, logo, and relevant information is now being added to slides. Hayden and Andrew's hard work is appreciated.
+- Work has been done on alternate aspects of the game, more specifically the HTML and CSS components. A start screen has been added, and an appropriate background image is now present.
 
 Blocking Issues:
+
+Objectives: 
+- Continue working on the wiki, updating the progress and work we've done since the last scrum, go over the daily objectives, and finally clearing up everyone's jobs after the scrum. 
+- 
 
 Who Does What?
 
