@@ -72,12 +72,13 @@ Review Progress:
 
 Blocking Issues:
 - There is a severe error in the game, not allowing for a player to click the bottom right corner and have an X or O appear. This is stopping Reid from further developing the game until the issue is solved. 
-- Hayden is absent from class today, ultimately meaning someone will have to take on more jobs, and less work will be done.
+- Hayden is absent from class today, ultimately meaning someone will have to take on more jobs, and less work will be done. 
 
 
 Objectives: 
 - Continue working on the wiki, updating the progress and work we've done since the last scrum, go over the daily objectives, and finally clearing up everyone's jobs after the scrum. 
-- 
+- Make the game more complex, instead of clicking buttons to make an X or O appear, increase the interactiveness, by clicking on each box.
+- Add more content to the slideshow, make it more informative and  
 
 Who Does What?
 
