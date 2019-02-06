@@ -78,8 +78,9 @@ Blocking Issues:
 Objectives: 
 - Continue working on the wiki, updating the progress and work we've done since the last scrum, go over the daily objectives, and finally clearing up everyone's jobs after the scrum. 
 - Make the game more complex, instead of clicking buttons to make an X or O appear, increase the interactiveness, by clicking on each box.
-- Add more content to the slideshow, make it more informative and  
-
+- Add more content to the slideshow, make it more informative, making it similar to an advertisement or pitch to a major company will be the key.
+- Update the burndown chart, crossing off the user stories that have been completed. 
+- Keep working on the CSS and HTML side of the game, background images, different components, objects.
 Who Does What?
 
 Scrum 3:
