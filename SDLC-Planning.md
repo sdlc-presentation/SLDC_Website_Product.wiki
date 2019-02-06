@@ -85,9 +85,9 @@ Objectives:
 
 Who Does What?
 
-Andrew: Assigned to further his progress on the presentation and continue helping Reid by testing for bugs, and help with fixing critical errors. The presentation is coming along well but needs improvement more time must be spent on it. 
+Andrew: Assigned to further his progress on the presentation and continue helping Reid by testing for bugs, and help with fixing critical errors. The presentation is coming along well but definitely needs improvement and more time must be spent on it. He tests for bugs reports them to our front-end programmer and contributes to the well-oiled machine that is our group.
 
-Hayden:
+Hayden: 
 
 Josh:
 
