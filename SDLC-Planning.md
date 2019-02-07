@@ -93,7 +93,7 @@ Josh: Responsible for the HTML, CSS, and presentation, Josh will maintain his pr
 
 Reid: Has put a noticeable amount of effort into our game, and works to enhance its many features. The button method has been replaced with an on-screen click, and he will commit more time and effort to add more features mentioned in the sprint backlog. He will continue to code, develop, and test our game, and also use his time to complete productive work on the presentation and burndown chart. Reid will continue to take steps forward and has been essential to our group thus far.
 
-Nick: Has been tasked with updating and finalizing the wiki
+Nick: Has been tasked with updating and finalizing the wiki, inserting the information gathered from each scrum, and provides a clear plan for each work period, a summary of our progress, and any issues. He also is the head tester of the game and works closely with Reid to ensure that critical errors are solved.
 
 
 Scrum 3:
