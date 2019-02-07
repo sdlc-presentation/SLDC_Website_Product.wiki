@@ -87,9 +87,9 @@ Who Does What?
 
 Andrew: Assigned to further his progress on the presentation and continue helping Reid by testing for bugs, and help with fixing critical errors. The presentation is coming along well but definitely needs improvement and more time must be spent on it. He tests for bugs reports them to our front-end programmer and contributes to the well-oiled machine that is our group.
 
-Hayden: 
+Hayden: Was absent this class, but will be tasked with the 
 
-Josh: Responsible for the HTML, CSS, and presentation, Josh will maintain his progress on the creation of the start/instruction screen and add more CSS components that will exemplify his hard-work and dedication. His work with the presentation, more specifically the content, is extremely appreciated, and he will progress further on the HTML and CSS side of our project, allowing Andrew and Hayden to focus soley on the presentation.
+Josh: Responsible for the HTML, CSS, and presentation, Josh will maintain his progress on the creation of the start/instruction screen and add more CSS components that will exemplify his hard-work and dedication. His work with the presentation, more specifically the content, is extremely appreciated, and he will progress further on the HTML and CSS side of our project, allowing Andrew and Hayden to focus solely on the presentation.
 
 Reid: Has put a noticeable amount of effort into our game, and works to enhance its many features. The button method has been replaced with an on-screen click, and he will commit more time and effort to add more features mentioned in the sprint backlog. He will continue to code, develop, and test our game, and also use his time to complete productive work on the presentation and burndown chart. Reid will continue to take steps forward and has been essential to our group thus far.
 
