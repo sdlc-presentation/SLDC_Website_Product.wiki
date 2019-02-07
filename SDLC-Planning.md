@@ -89,7 +89,7 @@ Andrew: Assigned to further his progress on the presentation and continue helpin
 
 Hayden: 
 
-Josh: Responsible for the HTML, CSS, and presentation
+Josh: Responsible for the HTML, CSS, and presentation, Josh will maintain his progress on the creation of the start/instruction screen and add more CSS components that will exemplify his hard-work and dedication. His work with the presentation, more specifically the content, is
 
 Reid: Has put a noticeable amount of effort into our game, and works to enhance its many features. The button method has been replaced with an on-screen click, and he will commit more time and effort to add more features mentioned in the sprint backlog. He will continue to code, develop, and test our game, and also use his time to complete productive work on the presentation and burndown chart. Reid will continue to take steps forward and has been essential to our group thus far.
 
