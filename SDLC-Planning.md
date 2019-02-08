@@ -18,8 +18,6 @@ This game will be suitable for children, more specifically from ages 4-8.
 
 Sprint Backlog:
 
-User Story: As a young child, I need interactive components or obstacles that should be integrated into this program. So that, by having other objects, the avatar can interact with them, for example, jumping over bushes or firing projectiles. This addition will enhance the game by giving it a purpose, such as avoiding obstacles or eliminating them. Without interactive components, the program will be pointless, with an avatar roaming around aimlessly.
-
 User Story: As an experienced social gamer, I need audio, including sound effects and background music, so the experience will be immersive. A simple explosion, scream, or running sound effect will help with immersing the player into the game, and fully absorbing them to achieve maximum exultation. Background music also works with enhancing the player experience and prevents a vapid game.
 
 User Story: As a competitive person, I need a scoring system integrated into the game so I can compare myself with others and surpass in another area. This implementation would be essential and add to the game's entertainment value.
