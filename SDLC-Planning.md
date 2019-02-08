@@ -105,10 +105,11 @@ Review of progress:
 - Wiki has been fully updated, up to scrum 1, with the sprint planning stage almost complete. Images of each scrum have been added, and the necessary requirement has been fulfilled.  
 - Work on presentation is nearly done, many of the slides have been completed, and content seems to be up to par.
 - Burndown chart is still be updated each scrum, user stories are being added, and crossed off when completed, steps are being taken in the right direction.
-- Josh's work with HTML and CSS has enabled him to create an instruction and start screen
+- Josh's work with HTML and CSS has enabled him to create an instruction and start screen with a good combination of colors strategically chosen to fit our target audience.
 
 Blocking Issues:
-
+- Reid's game still has some minor issues, with players being able to click on a square that has already been clicked on and change an X to an O or vice versa.
+- 
 
 Objectives:
 
