@@ -18,17 +18,17 @@ This game will be suitable for children, more specifically from ages 4-8.
 
 Sprint Backlog:
 
-User Story: As a teenage high school student, I need interactive components or obstacles that should be integrated into this program. So that, by having other objects, the avatar can interact with them, for example, jumping over bushes or firing projectiles. This addition will enhance the game by giving it a purpose, such as avoiding obstacles or eliminating them. Without interactive components, the program will be pointless, with an avatar roaming around aimlessly.
+User Story: As a young child, I need interactive components or obstacles that should be integrated into this program. So that, by having other objects, the avatar can interact with them, for example, jumping over bushes or firing projectiles. This addition will enhance the game by giving it a purpose, such as avoiding obstacles or eliminating them. Without interactive components, the program will be pointless, with an avatar roaming around aimlessly.
 
-User Story: As an experienced gamer, I need audio, including sound effects and background music, so the experience will be immersive. A simple explosion, scream, or running sound effect will help with immersing the player into the game, and fully absorbing them to achieve maximum exultation. Background music also works with enhancing the player experience and prevents a vapid game.
+User Story: As an experienced social gamer, I need audio, including sound effects and background music, so the experience will be immersive. A simple explosion, scream, or running sound effect will help with immersing the player into the game, and fully absorbing them to achieve maximum exultation. Background music also works with enhancing the player experience and prevents a vapid game.
 
 User Story: As a competitive person, I need a scoring system integrated into the game so I can compare myself with others and surpass in another area. This implementation would be essential and add to the game's entertainment value.
 
 User Story: As a product tester, I need to see a formal instructions/start screen to add some structure to the game. The instructions will provide the player with which buttons to press, and how to the play the game efficiently and have some prior knowledge. The start screen will be appreciated by not having players dive right into the game, giving some time to prepare mentally and physically.
 
-User Story: As a lazy person, I prefer/need to have buttons to click, with a simple function, so that I can understand and play the game easily, and by doing this, cater to a larger target audience. In addition, to this scoring system, it can be built upon and possibly be upgraded to have a high score system, and potentially a leaderboard, but this would require some advanced and possible unreachable complex code, especially in the time provided.
+User Story: As a lazy person, I prefer/need to have buttons to click, with a simple function, so that I can understand and play the game easily, and by doing this, cater to a larger target audience. This also includes any simple clicking, which would be even better, and more satisfying to play.
 
-User Story: Background Image
+User Story: As an artistic toddler, I need a background image so that the gaming experience feels more genuine, and entertaining to play. Eliminates the dull atmosphere of a game, and instead provides an exciting and exuberant appearance.
 
 Scrum 1:
 Photo of standup:
