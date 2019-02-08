@@ -38,10 +38,10 @@ Photo of standup:
 <img src = https://i.postimg.cc/qq8vWs1m/DSCF9232.jpg>
 
 Objectives: 
-- Assign taks/jobs to each member of the group, detailing what they will be in charge of working on.
+- Assign tasks/jobs to each member of the group, detailing what they will be in charge of working on.
 - Begin progress on the game, that includes javascript, HTML, and CSS. The game is going to be a tic-tac-toe game, with interactive buttons to click on.
 - Begin work on presentation, make it aesthetically pleasing, also commence the construction of the burndown chart, and wiki content.
-- Within wiki content, create user stories, in a sprint backlog, that will hopefully be featured in the game 
+- Within wiki content, document the events during the scrum, and what is discussed.
 - Work on testing/fixing bugs once parts of the game have been completed, troubleshoot.
 - Record the progress of each Scrum in the Wiki.
 
