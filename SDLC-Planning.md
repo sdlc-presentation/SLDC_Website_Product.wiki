@@ -125,7 +125,7 @@ Josh: Works on HTML and CSS, also on presentation, just some finishing touches.
 
 Andrew + Klayman: Will both work on presentation, and just fix any grammatical mistakes with the content portion. Also add finihing touches, including pictures, quotes etc.
 
-Nick: Look over presentation, finish up the wiki, and also make a script to help presenter rehearse for the presentation.
+Nick: Look over presentation, finish up the wiki.
 
 Sprint Review:
 
