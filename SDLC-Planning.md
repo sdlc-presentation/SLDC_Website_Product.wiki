@@ -101,6 +101,7 @@ Photo of standup:
 <img src = https://i.postimg.cc/3rV23J7s/DSCF9277.jpg>
 
 Review of progress:
+- Progress on the game has been made, Reid has programmed a tic-tac-toe game that similar to the real-life version, it requires altering the square, in this case through clicks. He has also added a function to reset the playing surface after the game is over, or if some human error was made. The decision to create an easily recognizable game that appeals to almost everyone was well-made, with many classmates crowding his computer just to play competitively against one of our peers. 
 
 
 Blocking Issues:
