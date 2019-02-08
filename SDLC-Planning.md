@@ -4,19 +4,17 @@
 Roles: Team, Product Owner, and Scrum Master, Coder, Designer
 
 Reid Gledhill: Coder
-As a member of the team, Reid works diligently to construct and develop a viable javascript program that will revolutionize the world of gaming. His main priority is using the object-orientated language javascript to code an interesting and enjoyable game that will be compelling and invaluable. 
 
-Andrew Wachsberg: Team
-Andrew serves as an integral part of this organization. His hard work with the presentation
+Andrew Wachsberg: Product Owner
 
-Nick Cai: Designer
+Nick Cai: Scrum Master
 
-Hayden Klayman: Scrum Master
+Hayden Klayman: Team
 
-Josh Dyer: Product Owner
+Josh Dyer: Designer
 
 Target Audience:
-This game will be suitable for children
+This game will be suitable for children, more specifically from ages 4-8.
 
 Sprint Backlog:
 
@@ -112,8 +110,8 @@ Blocking Issues:
 
 
 Objectives:
--Finish up the presentation, include all the necessary information and meet all requirements.
--The game, very nearly finished, just fixing and testing for bugs/errors.
+- Finish up the presentation, include all the necessary information and meet all requirements.
+- The game, very nearly finished, just fixing and testing for bugs/errors.
 - Finish up wiki, update the last scrum, add in burndown chart, fix anything wrong about the presentation.
 
 Who Does what?
