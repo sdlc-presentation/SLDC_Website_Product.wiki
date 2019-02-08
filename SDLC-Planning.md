@@ -30,7 +30,11 @@ User Story: As a lazy person, I prefer/need to have buttons to click, with a sim
 
 User Story: As an artistic toddler, I need a background image so that the gaming experience feels more genuine, and entertaining to play. Eliminates the dull atmosphere of a game, and instead provides an exciting and exuberant appearance.
 
+Burndown Chart:
+
 <img src = https://i.postimg.cc/fTd2ZLBy/Screen-Shot-2019-02-07-at-10-23-22-PM.png>
+
+
 Scrum 1:
 Photo of standup:
 <img src = https://i.postimg.cc/qq8vWs1m/DSCF9232.jpg>
