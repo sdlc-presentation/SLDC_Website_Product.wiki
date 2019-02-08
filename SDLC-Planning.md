@@ -133,9 +133,11 @@ Sprint Review:
 
 Demo of Minimum Viable Product:
 
-Humble brag about code/design:
+Humblebrag about code/design:
 
+Sprint retrospective on process/group work:
 
+The overall group work and effectiveness could have been tweaked. We tried to assign tasks based on the strengths and willingness of each group member, and at the beginning, it worked out. People were being productive, and those who preferred to work alone did so, (Nick and Reid), but after the second scrum, it became evident that the workload was not evenly split, and a few group members had to commit a significant more amount of time and effort than others. This is when our group work was not effective, if we split the workload evenly, it would have been less stressful, and more collaborative and would result in the incorporation of new ideas from a variety of individuals.
 
 
 
