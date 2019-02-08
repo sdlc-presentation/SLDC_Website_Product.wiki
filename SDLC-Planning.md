@@ -24,7 +24,7 @@ User Story: As an experienced social gamer, I need audio, including sound effect
 
 User Story: As a competitive person, I need a scoring system integrated into the game so I can compare myself with others and surpass in another area. This implementation would be essential and add to the game's entertainment value.
 
-User Story: As a product tester, I need to see a formal instructions/start screen to add some structure to the game. The instructions will provide the player with which buttons to press, and how to the play the game efficiently and have some prior knowledge. The start screen will be appreciated by not having players dive right into the game, giving some time to prepare mentally and physically.
+User Story: As a toddler who needs lots of help, I need to see a formal instructions/start screen to add some structure to the game. The instructions will provide the player with which buttons to press, and how to the play the game efficiently and have some prior knowledge. The start screen will be appreciated by not having players dive right into the game, giving some time to prepare mentally and physically.
 
 User Story: As a lazy person, I prefer/need to have buttons to click, with a simple function, so that I can understand and play the game easily, and by doing this, cater to a larger target audience. This also includes any simple clicking, which would be even better, and more satisfying to play.
 
