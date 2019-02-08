@@ -30,6 +30,7 @@ User Story: As a lazy person, I prefer/need to have buttons to click, with a sim
 
 User Story: As an artistic toddler, I need a background image so that the gaming experience feels more genuine, and entertaining to play. Eliminates the dull atmosphere of a game, and instead provides an exciting and exuberant appearance.
 
+<img src = https://i.postimg.cc/fTd2ZLBy/Screen-Shot-2019-02-07-at-10-23-22-PM.png>
 Scrum 1:
 Photo of standup:
 <img src = https://i.postimg.cc/qq8vWs1m/DSCF9232.jpg>
@@ -123,6 +124,12 @@ Josh: Works on HTML and CSS, also on presentation, just some finishing touches.
 Andrew + Klayman: Will both work on presentation, and just fix any grammatical mistakes with the content portion. Also add finihing touches, including pictures, quotes etc.
 
 Nick: Look over presentation, finish up the wiki, and also make a script to help presenter rehearse for the presentation.
+
+Sprint Review:
+
+Demo of Minimum Viable Product:
+
+Humble brag about code/design:
 
 
 
