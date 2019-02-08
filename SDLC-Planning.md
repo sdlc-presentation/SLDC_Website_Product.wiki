@@ -112,7 +112,9 @@ Blocking Issues:
 
 
 Objectives:
-
+-Finish up the presentation, include all the necessary information and meet all requirements.
+-Game, very nearly finished, just fixing and testing for bugs/errors.
+-
 
 Who Does what?
 
