@@ -113,10 +113,18 @@ Blocking Issues:
 
 Objectives:
 -Finish up the presentation, include all the necessary information and meet all requirements.
--Game, very nearly finished, just fixing and testing for bugs/errors.
--
+-The game, very nearly finished, just fixing and testing for bugs/errors.
+- Finish up wiki, update the last scrum, add in burndown chart, fix anything wrong about the presentation.
 
 Who Does what?
+
+Reid: Will finish up the javascript game, by fixing any bugs/glitches, and by letting more and more people test it out, and reveal any errors.
+
+Josh: Works on HTML and CSS, also on presentation, just some finishing touches.
+
+Andrew + Klayman: Will both work on presentation, and just fix any grammatical mistakes with the content portion. Also add finihing touches, including pictures, quotes etc.
+
+Nick: Look over presentation, finish up the wiki, and also make a script to help presenter rehearse for the presentation.
 
 
 
