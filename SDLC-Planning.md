@@ -109,7 +109,7 @@ Review of progress:
 
 Blocking Issues:
 - Reid's game still has some minor issues, with players being able to click on a square that has already been clicked on and change an X to an O or vice versa.
-- 
+
 
 Objectives:
 
