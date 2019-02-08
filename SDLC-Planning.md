@@ -30,7 +30,7 @@ User Story: As an artistic toddler, I need a background image so that the gaming
 
 Burndown Chart:
 
-<img src = https://i.postimg.cc/Pqn007ZL/Screen-Shot-2019-02-08-at-12-36-11-AM.png>
+<img src = https://i.postimg.cc/t4LCb7ws/Screen-Shot-2019-02-08-at-8-32-51-AM.png>
 
 
 Scrum 1:
