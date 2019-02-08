@@ -132,6 +132,9 @@ Sprint Review:
 Demo of Minimum Viable Product:
 
 Humblebrag about code/design:
+<img src = https://i.postimg.cc/RhJqK830/Screen-Shot-2019-02-07-at-7-31-25-PM.jpg>
+<img src = https://i.postimg.cc/D0GLnmP5/Screen-Shot-2019-02-08-at-9-18-09-AM.png>
+This is a function that determines where and what piece is placed on the tic tac toe grid. The images within the table act as buttons that run a function. Each button triggers a different parameter within that function that tells the computer which button is being pressed. The function checks for the loc(the parameter) and changes the image in the table to player.png. player is a global variable(either “x” or “o”) that changes with each turn.
 
 Sprint retrospective on process/group work:
 
